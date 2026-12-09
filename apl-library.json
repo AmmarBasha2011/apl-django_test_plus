@@ -1,20 +1,20 @@
 {
-  "name": "django_test_plus",
-  "package": "django-test-plus",
-  "version": "1.0.0",
-  "title": "مكتبة django_test_plus — مكتبة test_plus للغة APL للغة APL",
-  "description": "مكتبة test_plus للغة APL. كلمات عربية للغة APL تلف حزمة test_plus.",
-  "entry": "django_test_plus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-test-plus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_test_plus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_test_plus"
+ "name": "django_test_plus",
+ "package": "django-test-plus",
+ "version": "1.0.0",
+ "title": "مكتبة django_test_plus للغة APL",
+ "description": "مكتبة test_plus للغة APL. كلمات عربية للغة APL تلف حزمة test_plus.",
+ "entry": "django_test_plus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-test-plus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_test_plus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_test_plus"
 }
